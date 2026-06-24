@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2a.ia.br — Domínio Ultra-Premium à Venda</title>
+  <meta name="description" content="2a.ia.br — domínio ultra-premium disponível para venda. 2 caracteres + .ia.br. A segunda via reinventada pela inteligência artificial." />
+  <meta property="og:title" content="2a.ia.br — Domínio Ultra-Premium à Venda" />
+  <meta property="og:description" content="2ª via + IA. O domínio definitivo para automação de documentos no Brasil. Ultra-curto, irrepetível." />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-695HDCTS63"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-695HDCTS63');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --accent:       #00C2FF;
+      --accent-2:     #0099CC;
+      --accent-light: #5DD9FF;
+      --accent-bright:#00E5FF;
+      --accent-dim:   rgba(0,194,255,0.10);
+      --dark:         #010810;
+      --dark-2:       #040F1A;
+      --dark-3:       #081828;
+      --text:         #EEF8FF;
+      --text-dim:     rgba(238,248,255,0.50);
+      --border:       rgba(0,194,255,0.18);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--dark);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* NOISE */
+    body::before {
+      content: '';
+      position: fixed; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none; z-index: 0; opacity: 0.35;
+    }
+
+    .glow-bg {
+      position: fixed;
+      width: 1000px; height: 1000px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,194,255,0.06) 0%, transparent 70%);
+      top: -400px; left: 50%;
+      transform: translateX(-50%);
+      pointer-events: none; z-index: 0;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    header { padding: 32px 0 0; text-align: center; }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-dim);
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      padding: 6px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent-light);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 48px;
+    }
+
+    .badge-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: #4CAF50;
+      box-shadow: 0 0 8px #4CAF50;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+
+    /* ── DOCUMENTO ANIMATION ── */
+    .doc-animation {
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      gap: 0;
+      margin-bottom: 32px;
+      height: 72px;
+      position: relative;
+    }
+
+    .doc-card {
+      width: 48px;
+      height: 60px;
+      border-radius: 6px;
+      border: 1.5px solid var(--border);
+      background: var(--dark-2);
+      position: absolute;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+    }
+
+    .doc-card-1 {
+      transform: rotate(-5deg) translate(-28px, 0);
+      opacity: 0.45;
+      animation: docBehind 3s ease-in-out infinite;
+    }
+
+    .doc-card-2 {
+      border-color: var(--accent);
+      box-shadow: 0 0 20px rgba(0,194,255,0.20);
+      transform: rotate(3deg) translate(22px, -4px);
+      animation: docFront 3s ease-in-out infinite;
+      z-index: 2;
+    }
+
+    .doc-card-2::after {
+      content: '2ª';
+      position: absolute;
+      top: 4px;
+      right: 5px;
+      font-size: 8px;
+      font-weight: 800;
+      color: var(--accent-bright);
+    }
+
+    .doc-line {
+      width: 28px;
+      height: 3px;
+      border-radius: 2px;
+      background: var(--border);
+    }
+
+    .doc-line-accent {
+      background: rgba(0,194,255,0.5);
+    }
+
+    @keyframes docBehind {
+      0%, 100% { transform: rotate(-5deg) translate(-28px, 0); opacity: 0.45; }
+      50%       { transform: rotate(-3deg) translate(-30px, 2px); opacity: 0.35; }
+    }
+
+    @keyframes docFront {
+      0%, 100% { transform: rotate(3deg) translate(22px, -4px); box-shadow: 0 0 20px rgba(0,194,255,0.20); }
+      50%       { transform: rotate(4deg) translate(24px, -8px); box-shadow: 0 0 32px rgba(0,194,255,0.35); }
+    }
+
+    .ultra-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--accent-2), var(--accent-bright));
+      border-radius: 6px;
+      padding: 3px 10px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--dark);
+      margin-bottom: 20px;
+    }
+
+    /* HERO */
+    .hero { padding: 16px 0 80px; text-align: center; }
+
+    .domain-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: baseline;
+      gap: 0;
+      margin-bottom: 4px;
+    }
+
+    .domain-name {
+      font-size: clamp(100px, 22vw, 200px);
+      font-weight: 900;
+      line-height: 0.9;
+      letter-spacing: -0.05em;
+      background: linear-gradient(135deg, #5DD9FF 0%, #00C2FF 45%, #006A99 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      position: relative;
+    }
+
+    .domain-name::after {
+      content: '2a';
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, #5DD9FF 0%, #00C2FF 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: blur(32px);
+      opacity: 0.30;
+      z-index: -1;
+    }
+
+    .domain-ext {
+      font-size: clamp(22px, 5vw, 44px);
+      font-weight: 700;
+      color: var(--text-dim);
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+    }
+
+    .domain-tld {
+      font-size: 13px;
+      color: var(--text-dim);
+      font-weight: 400;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 40px;
+    }
+
+    .hero-headline {
+      font-size: clamp(22px, 4vw, 36px);
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 20px;
+      max-width: 680px;
+      margin-left: auto; margin-right: auto;
+    }
+
+    .hero-headline em { font-style: normal; color: var(--accent-light); }
+
+    .hero-sub {
+      font-size: clamp(15px, 2vw, 18px);
+      color: var(--text-dim);
+      line-height: 1.7;
+      max-width: 580px;
+      margin: 0 auto 56px;
+    }
+
+    /* STATS */
+    .stats {
+      display: flex;
+      justify-content: center;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--dark-2);
+      overflow: hidden;
+      max-width: 720px;
+      margin: 0 auto 80px;
+    }
+
+    .stat {
+      flex: 1; padding: 28px 16px;
+      text-align: center;
+      border-right: 1px solid var(--border);
+    }
+
+    .stat:last-child { border-right: none; }
+
+    .stat-value {
+      font-size: clamp(20px, 4vw, 32px);
+      font-weight: 800;
+      color: var(--accent-light);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .stat-label {
+      font-size: 11px; color: var(--text-dim);
+      text-transform: uppercase; letter-spacing: 0.08em; font-weight: 500;
+    }
+
+    /* DIVIDER */
+    .divider {
+      display: flex; align-items: center; gap: 16px; margin: 0 0 56px;
+    }
+
+    .divider-line { flex: 1; height: 1px; background: var(--border); }
+    .divider-label {
+      font-size: 11px; color: var(--text-dim);
+      text-transform: uppercase; letter-spacing: 0.12em; white-space: nowrap;
+    }
+
+    .section-title {
+      font-size: clamp(18px, 3vw, 26px);
+      font-weight: 700; margin-bottom: 32px; text-align: center;
+    }
+
+    /* SEGUNDA VIA CARDS */
+    .via-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      margin-bottom: 60px;
+    }
+
+    .via-card {
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 14px;
+      text-align: center;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .via-card:hover { border-color: var(--accent); transform: translateY(-3px); }
+
+    .via-card-icon { font-size: 28px; margin-bottom: 10px; }
+    .via-card-label {
+      font-size: 12px; color: var(--text-dim); line-height: 1.4;
+    }
+    .via-card-label strong { color: var(--accent-light); display: block; font-size: 14px; font-weight: 700; margin-bottom: 2px; }
+
+    /* USE CASES */
+    .usecases {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 16px;
+      margin-bottom: 80px;
+    }
+
+    .usecase-card {
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 24px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .usecase-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+
+    .usecase-icon { font-size: 30px; margin-bottom: 14px; display: block; }
+    .usecase-title { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .usecase-desc { font-size: 14px; color: var(--text-dim); line-height: 1.6; }
+
+    /* PREMIUM */
+    .premium-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-bottom: 80px;
+    }
+
+    .premium-item {
+      background: var(--dark-3);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .premium-check { color: var(--accent-light); font-size: 18px; flex-shrink: 0; margin-top: 2px; }
+    .premium-text { font-size: 14px; color: var(--text-dim); line-height: 1.5; }
+    .premium-text strong { color: var(--text); display: block; font-weight: 600; margin-bottom: 2px; }
+
+    /* CTA */
+    .cta-section {
+      background: linear-gradient(135deg, var(--dark-2) 0%, var(--dark-3) 100%);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 56px 40px;
+      text-align: center;
+      margin-bottom: 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-section::before {
+      content: '';
+      position: absolute;
+      top: -100px; left: 50%;
+      transform: translateX(-50%);
+      width: 500px; height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,194,255,0.07) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .cta-title { font-size: clamp(22px, 4vw, 34px); font-weight: 800; margin-bottom: 12px; }
+    .cta-sub { color: var(--text-dim); font-size: 16px; margin-bottom: 36px; line-height: 1.6; }
+
+    .cta-email-block {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--dark);
+      border: 1px solid var(--accent);
+      border-radius: 12px;
+      padding: 18px 28px;
+      margin-bottom: 20px;
+      cursor: pointer;
+      transition: background 0.2s, box-shadow 0.2s;
+      text-decoration: none;
+    }
+
+    .cta-email-block:hover {
+      background: var(--accent-dim);
+      box-shadow: 0 0 40px rgba(0,194,255,0.15);
+    }
+
+    .cta-email-icon { font-size: 22px; }
+    .cta-email-text {
+      font-size: clamp(15px, 2.5vw, 19px);
+      font-weight: 700;
+      color: var(--accent-light);
+      letter-spacing: 0.01em;
+    }
+
+    .cta-hint { font-size: 13px; color: var(--text-dim); }
+    .copy-feedback { display: none; font-size: 13px; color: #4CAF50; margin-top: 8px; }
+
+    footer { border-top: 1px solid var(--border); padding: 32px 0; text-align: center; }
+    .footer-text { font-size: 13px; color: var(--text-dim); line-height: 1.8; }
+    .footer-domain { color: var(--accent-light); font-weight: 600; }
+
+    @media (max-width: 600px) {
+      .stats { flex-direction: column; }
+      .stat { border-right: none; border-bottom: 1px solid var(--border); }
+      .stat:last-child { border-bottom: none; }
+      .cta-section { padding: 40px 24px; }
+      .via-cards { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <div class="glow-bg"></div>
+
+  <div class="container">
+    <header>
+      <div class="badge">
+        <span class="badge-dot"></span>
+        Domínio disponível para venda
+      </div>
+    </header>
+
+    <section class="hero">
+      <!-- DOCUMENTO ANIMATION -->
+      <div class="doc-animation">
+        <div class="doc-card doc-card-1">
+          <div class="doc-line"></div>
+          <div class="doc-line"></div>
+          <div class="doc-line"></div>
+        </div>
+        <div class="doc-card doc-card-2">
+          <div class="doc-line doc-line-accent"></div>
+          <div class="doc-line doc-line-accent"></div>
+          <div class="doc-line"></div>
+        </div>
+      </div>
+
+      <div class="ultra-badge">Ultra-Premium · 2 chars + .ia.br</div>
+
+      <div class="domain-wrap">
+        <div class="domain-name">2a</div>
+        <div class="domain-ext">.ia.br</div>
+      </div>
+      <p class="domain-tld">Domínio Ultra-Premium · Registro.br Oficial · Extensão IA</p>
+
+      <h1 class="hero-headline">
+        A <em>2ª via reinventada</em><br />pela inteligência artificial.
+      </h1>
+      <p class="hero-sub">
+        <strong>2a</strong> — como todo brasileiro escreve "2ª via". Centenas de milhões de buscas por ano.<br />
+        <strong>.ia.br</strong> — extensão oficial de Inteligência Artificial no Brasil.<br />
+        Um domínio que se lê, se lembra e converte antes de qualquer explicação.
+      </p>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-value">2</div>
+          <div class="stat-label">Chars antes do ponto</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">2ª via</div>
+          <div class="stat-label">Proposta de valor</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">.ia.br</div>
+          <div class="stat-label">Extensão oficial IA</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">100%</div>
+          <div class="stat-label">Único no mercado</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- O QUE 2a REPRESENTA -->
+    <div class="divider">
+      <div class="divider-line"></div>
+      <span class="divider-label">Documentos que todo brasileiro já buscou</span>
+      <div class="divider-line"></div>
+    </div>
+
+    <div class="via-cards">
+      <div class="via-card">
+        <div class="via-card-icon">💡</div>
+        <div class="via-card-label"><strong>2ª via de conta</strong>Energia elétrica</div>
+      </div>
+      <div class="via-card">
+        <div class="via-card-icon">🏦</div>
+        <div class="via-card-label"><strong>2ª via de boleto</strong>Bancos & fintechs</div>
+      </div>
+      <div class="via-card">
+        <div class="via-card-icon">🚗</div>
+        <div class="via-card-label"><strong>2ª via de IPVA</strong>Governo digital</div>
+      </div>
+      <div class="via-card">
+        <div class="via-card-icon">📱</div>
+        <div class="via-card-label"><strong>2ª via de fatura</strong>Telecom</div>
+      </div>
+      <div class="via-card">
+        <div class="via-card-icon">🏥</div>
+        <div class="via-card-label"><strong>2ª via de apólice</strong>Seguradoras</div>
+      </div>
+    </div>
+
+    <!-- USE CASES -->
+    <div class="divider">
+      <div class="divider-line"></div>
+      <span class="divider-label">Aplicações estratégicas</span>
+      <div class="divider-line"></div>
+    </div>
+
+    <h2 class="section-title">Quem precisa deste domínio?</h2>
+
+    <div class="usecases">
+      <div class="usecase-card">
+        <span class="usecase-icon">⚡</span>
+        <div class="usecase-title">Utilities & Energia</div>
+        <p class="usecase-desc">Plataforma de segunda via inteligente para distribuidoras de energia. IA que identifica o cliente, gera o boleto e envia no canal certo — sem fila, sem atendente.</p>
+      </div>
+      <div class="usecase-card">
+        <span class="usecase-icon">🏛️</span>
+        <div class="usecase-title">Governo Digital</div>
+        <p class="usecase-desc">Emissão de segunda via de certidões, documentos oficiais, IPTU, IPVA e tributos via IA conversacional. Integração com Gov.br, Receita Federal e portais municipais.</p>
+      </div>
+      <div class="usecase-card">
+        <span class="usecase-icon">🤖</span>
+        <div class="usecase-title">Automação de Documentos</div>
+        <p class="usecase-desc">API de segunda via universal — qualquer empresa conecta, qualquer documento é gerado com IA. Boleto, NF-e, contrato, laudo, apólice. Um endpoint para tudo.</p>
+      </div>
+      <div class="usecase-card">
+        <span class="usecase-icon">📞</span>
+        <div class="usecase-title">Contact Center com IA</div>
+        <p class="usecase-desc">Substituição de SAC por agente de IA especializado em segunda via. Resolve 80% dos contatos sem transferência humana — segunda via é a demanda #1 em call centers.</p>
+      </div>
+      <div class="usecase-card">
+        <span class="usecase-icon">🏢</span>
+        <div class="usecase-title">Condomínios & Imóveis</div>
+        <p class="usecase-desc">Segunda via de boleto condominial, recibos, escrituras e registros via IA. Integração com cartórios digitais e assinatura eletrônica ICP-Brasil.</p>
+      </div>
+      <div class="usecase-card">
+        <span class="usecase-icon">🎓</span>
+        <div class="usecase-title">Educação & Certificados</div>
+        <p class="usecase-desc">Segunda via de diploma, histórico, certificado e declarações via IA. Validação em tempo real junto ao MEC e blockchain — mercado bilionário em credencialismo digital.</p>
+      </div>
+    </div>
+
+    <!-- WHY PREMIUM -->
+    <div class="divider">
+      <div class="divider-line"></div>
+      <span class="divider-label">Por que é ultra-premium</span>
+      <div class="divider-line"></div>
+    </div>
+
+    <h2 class="section-title">Ativos únicos deste domínio</h2>
+
+    <div class="premium-grid">
+      <div class="premium-item">
+        <span class="premium-check">◆</span>
+        <div class="premium-text">
+          <strong>Apenas 2 caracteres</strong>
+          Um dos domínios mais curtos possíveis em .ia.br — nível de raridade equivalente a letras únicas no .com global.
+        </div>
+      </div>
+      <div class="premium-item">
+        <span class="premium-check">◆</span>
+        <div class="premium-text">
+          <strong>"2a" = "2ª via" instantâneo</strong>
+          Todo brasileiro lê "segunda via" ao ver "2a". Marca descritiva que dispensa explicação — zero custo de brand awareness.
+        </div>
+      </div>
+      <div class="premium-item">
+        <span class="premium-check">◆</span>
+        <div class="premium-text">
+          <strong>SEO de categoria</strong>
+          "Segunda via de conta", "segunda via de boleto", "2ª via IPVA" — centenas de milhões de buscas por ano no Brasil.
+        </div>
+      </div>
+      <div class="premium-item">
+        <span class="premium-check">◆</span>
+        <div class="premium-text">
+          <strong>Timing perfeito</strong>
+          Gov.br digitalizando todos os serviços. LGPD e Open Finance acelerando automação documental. O mercado está aquecendo agora.
+        </div>
+      </div>
+      <div class="premium-item">
+        <span class="premium-check">◆</span>
+        <div class="premium-text">
+          <strong>Extensão .ia.br oficial</strong>
+          Mantida pelo NIC.br/Registro.br — máxima credibilidade institucional. Confiança do .br com posicionamento de IA.
+        </div>
+      </div>
+      <div class="premium-item">
+        <span class="premium-check">◆</span>
+        <div class="premium-text">
+          <strong>Irrepetível</strong>
+          2a.ia.br existe uma única vez no espaço de nomes brasileiro. Quem adquire detém o ativo para sempre.
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <section class="cta-section" id="contato">
+      <h2 class="cta-title">Adquira 2a.ia.br</h2>
+      <p class="cta-sub">
+        Transferência via Registro.br com toda a documentação legal.<br />
+        Negociação direta, sem intermediários.
+      </p>
+
+      <a class="cta-email-block" href="mailto:dominiodisponivelsp@gmail.com?subject=Interesse em 2a.ia.br&body=Olá, tenho interesse em adquirir o domínio 2a.ia.br. Podemos conversar?" id="emailBtn">
+        <span class="cta-email-icon">✉</span>
+        <span class="cta-email-text">dominiodisponivelsp@gmail.com</span>
+      </a>
+
+      <p class="cta-hint">Clique para enviar e-mail · Transferência por Registro.br · Pagamento seguro</p>
+      <p class="copy-feedback" id="copyFeedback">E-mail copiado!</p>
+    </section>
+
+    <footer>
+      <p class="footer-text">
+        <span class="footer-domain">2a.ia.br</span> — Domínio ultra-premium disponível para venda<br />
+        Registrado no <strong>Registro.br</strong> · Transferência oficial garantida<br />
+        <span style="opacity:0.4; font-size:12px;">© 2026 · Todos os direitos reservados ao atual titular</span>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('emailBtn').addEventListener('click', function() {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText('dominiodisponivelsp@gmail.com').then(() => {
+          document.getElementById('copyFeedback').style.display = 'block';
+          setTimeout(() => { document.getElementById('copyFeedback').style.display = 'none'; }, 2500);
+        }).catch(() => {});
+      }
+    });
+  </script>
+</body>
+</html>
